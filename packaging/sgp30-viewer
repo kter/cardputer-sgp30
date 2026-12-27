@@ -1,0 +1,3 @@
+#!/bin/sh
+export PYTHONPATH=/usr/lib/sgp30-viewer PYTHONDONTWRITEBYTECODE=1
+exec python3 -m sgp30app.viewer

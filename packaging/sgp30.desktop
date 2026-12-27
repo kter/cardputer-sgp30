@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=SGP30
+Comment=Air quality viewer (TVOC / eCO2)
+Exec=/usr/share/APPLaunch/bin/sgp30-viewer
+Icon=share/images/sgp30.png
+Terminal=false

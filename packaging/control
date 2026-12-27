@@ -1,0 +1,8 @@
+Package: sgp30-viewer
+Version: 0.1.0
+Architecture: all
+Maintainer: sgp30-viewer <noreply@example.invalid>
+Depends: python3, python3-pil, python3-numpy, python3-evdev, python3-smbus2, fonts-noto-cjk, fonts-dejavu-core
+Section: utils
+Priority: optional
+Description: SGP30 air quality logger and viewer for M5CardputerZero APPLaunch
